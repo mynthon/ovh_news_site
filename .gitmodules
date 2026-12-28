@@ -1,0 +1,6 @@
+[submodule "dbapi"]
+	path = dbapi
+	url = git@github.com:mynthon/ovh_dbapi.git
+[submodule "deploy"]
+	path = deploy
+	url = git@github.com:mynthon/ovh_deployer.git
